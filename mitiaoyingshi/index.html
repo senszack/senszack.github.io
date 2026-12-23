@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜祧影视官网_国产剧集在线观看_蜜祧影视高清片库</title>
+<meta name="description" content="蜜祧影视官网提供国产剧集、院线电影与原创短剧的高清在线观看，海量正版片库、智能推荐与多端同步，带来沉浸式追剧体验。">
+<meta name="keywords" content="蜜祧影视,蜜祧影视官网,国产剧集,在线电影,高清片库,原创短剧">
+<link rel="canonical" href="https://www.mitao-video.example/">
+<style>
+  :root{
+    --brand:#4b2e83;
+    --brand-2:#7a4fd1;
+    --accent:#ff7a59;
+    --accent-2:#ffb86b;
+    --ink:#1b1730;
+    --ink-2:#3d3660;
+    --muted:#6d6790;
+    --line:#e3def2;
+    --bg:#f6f4fd;
+    --bg-2:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(75,46,131,.12);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{color:var(--accent);}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:8px;top:8px;}
+
+  /* 头部 */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    white-space:nowrap;
+  }
+  .logo span{font-size:.72rem;display:block;color:var(--muted);-webkit-text-fill-color:var(--muted);letter-spacing:.18em;font-weight:600;}
+  nav{margin-left:auto;}
+  nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+  nav a{
+    display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);
+    font-size:.95rem;font-weight:600;transition:.2s;
+  }
+  nav a:hover,nav a:focus-visible{background:var(--bg);color:var(--brand);}
+  nav a.active{background:var(--brand);color:#fff;}
+  .burger{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    width:44px;height:40px;margin-left:auto;cursor:pointer;color:var(--brand);
+    font-size:1.2rem;line-height:1;
+  }
+
+  /* 首屏 */
+  .hero{
+    background:
+      radial-gradient(900px 500px at 85% 0%,rgba(255,122,89,.22),transparent 60%),
+      radial-gradient(700px 480px at 5% 100%,rgba(122,79,209,.28),transparent 60%),
+      linear-gradient(160deg,#241a45,#12102a 70%);
+    color:#fff;padding:3.6rem 0 3.2rem;position:relative;overflow:hidden;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+  .hero h1{font-size:clamp(1.75rem,4vw,2.7rem);line-height:1.28;margin:.4rem 0 1rem;font-weight:800;}
+  .hero h1 em{font-style:normal;color:var(--accent-2);}
+  .hero p{color:#d6d0ee;font-size:1.02rem;margin:0 0 1.5rem;max-width:34rem;}
+  .tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+  .tag{
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+    padding:.28rem .75rem;border-radius:999px;font-size:.84rem;color:#efeaff;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+    border:none;font:inherit;font-weight:700;font-size:.98rem;
+    padding:.8rem 1.5rem;border-radius:999px;transition:.22s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#2a1a10;box-shadow:0 8px 22px rgba(255,122,89,.35);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,122,89,.45);}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);}
+  .btn-ghost:hover{background:rgba(255,255,255,.2);}
+  .hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap;}
+  .hero-stats div b{display:block;font-size:1.5rem;color:var(--accent-2);}
+  .hero-stats div small{color:#c7c0e2;font-size:.85rem;}
+  .poster-stack{
+    display:grid;grid-template-columns:1fr 1fr;gap:.9rem;
+  }
+  .poster-stack figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.4);position:relative;transition:.3s;}
+  .poster-stack figure:nth-child(1){transform:translateY(-14px) rotate(-1.5deg);}
+  .poster-stack figure:nth-child(3){grid-column:1 / -1;transform:translateY(-6px);}
+  .poster-stack figure:hover{transform:translateY(-6px) scale(1.02);}
+  .poster-stack figcaption{
+    position:absolute;inset:auto 0 0 0;padding:.7rem .9rem;
+    background:linear-gradient(transparent,rgba(10,8,25,.88));
+    color:#fff;font-size:.88rem;font-weight:700;
+  }
+
+  /* 通用 section */
+  section{padding:3.4rem 0;}
+  .sec-head{max-width:46rem;margin-bottom:1.9rem;}
+  .sec-head .kicker{
+    color:var(--brand-2);font-weight:800;letter-spacing:.16em;font-size:.78rem;text-transform:uppercase;
+  }
+  .sec-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin:.35rem 0 .6rem;font-weight:800;}
+  .sec-head p{color:var(--muted);margin:0;}
+  .white{background:var(--bg-2);}
+
+  /* 卡片网格 */
+  .grid{display:grid;gap:1.2rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-4{grid-template-columns:repeat(4,1fr);}
+  .card{
+    background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;transition:.25s;position:relative;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#cdc2ee;}
+  .card h3{margin:.2rem 0 .55rem;font-size:1.08rem;}
+  .card p{color:var(--muted);font-size:.94rem;margin:0;}
+  .icon{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,rgba(75,46,131,.12),rgba(255,122,89,.16));
+    font-size:1.25rem;margin-bottom:.7rem;
+  }
+
+  /* 片库 */
+  .filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42rem 1rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem;font-weight:600;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand);}
+  .chip.on{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .search{
+    margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+    border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem;}
+  .search input{border:none;outline:none;font:inherit;font-size:.92rem;width:11rem;background:transparent;color:var(--ink);}
+  .search input::placeholder{color:#a49dc0;}
+  .search button{
+    border:none;background:var(--brand);color:#fff;border-radius:999px;
+    padding:.4rem .95rem;font:inherit;font-size:.86rem;font-weight:700;cursor:pointer;
+  }
+  .search button:hover{background:var(--brand-2);}
+  .film{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s;display:flex;flex-direction:column;}
+  .film:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .film .thumb{aspect-ratio:16/10;overflow:hidden;background:#eae5fa;}
+  .film .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s;}
+  .film:hover .thumb img{transform:scale(1.06);}
+  .film .body{padding:.85rem 1rem 1rem;}
+  .film .meta{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em;}
+  .film h3{margin:.25rem 0 .35rem;font-size:1rem;}
+  .film p{font-size:.88rem;color:var(--muted);margin:0 0 .7rem;}
+  .film-actions{display:flex;align-items:center;gap:.5rem;font-size:.85rem;}
+  .like{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.28rem .7rem;font:inherit;font-size:.82rem;cursor:pointer;transition:.2s;
+  }
+  .like:hover{border-color:var(--accent);color:var(--accent);}
+  .like.on{background:#fff1eb;border-color:var(--accent);color:#d3542f;font-weight:700;}
+  .fav{margin-left:auto;cursor:pointer;color:#a49dc0;background:none;border:none;font:inherit;font-size:.82rem;}
+  .fav.on{color:var(--brand);font-weight:700;}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;}
+
+  /* 原创栏目 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .split figcaption{font-size:.84rem;color:var(--muted);padding:.7rem 1rem;background:#fff;border-top:1px solid var(--line);}
+  .list-clean{list-style:none;margin:1rem 0 0;padding:0;}
+  .list-clean li{padding:.55rem 0 .55rem 1.7rem;position:relative;color:var(--ink-2);font-size:.95rem;border-bottom:1px dashed var(--line);}
+  .list-clean li:before{content:"✦";position:absolute;left:0;color:var(--accent);font-size:.85rem;}
+
+  /* 数据条 */
+  .metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+  .metric{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem .8rem;}
+  .metric b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2;}
+  .metric small{color:var(--muted);font-size:.85rem;}
+
+  /* FAQ */
+  .faq{max-width:52rem;margin-inline:auto;}
+  .qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+  .qa button{
+    width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+    padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+  }
+  .qa button:hover{color:var(--brand);}
+  .qa .a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--muted);font-size:.95rem;}
+  .qa.open .a{max-height:20rem;padding:0 1.1rem 1.1rem;}
+  .qa .sign{color:var(--accent);font-size:1.1rem;transition:.25s;}
+  .qa.open .sign{transform:rotate(45deg);}
+
+  /* 评论/互动 */
+  .community{display:grid;grid-template-columns:1.35fr .65fr;gap:1.5rem;}
+  .cmt{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;margin-bottom:.8rem;}
+  .cmt header{display:flex;align-items:center;gap:.7rem;font-size:.9rem;}
+  .avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-weight:800;font-size:.9rem;flex:none;}
+  .cmt time{margin-left:auto;color:#a49dc0;font-size:.8rem;}
+  .cmt p{margin:.6rem 0 0;font-size:.94rem;color:var(--ink-2);}
+  .more-cmt{display:none;}
+  .more-cmt.show{display:block;}
+
+  /* 提示 */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+    background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);transition:.35s;z-index:99;
+  }
+  .toast.show{transform:translate(-50%,0);}
+
+  /* 回到顶部 */
+  .totop{
+    position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  .totop.show{opacity:1;pointer-events:auto;}
+  .totop:hover{background:var(--brand-2);}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(135deg,#2a1e52,#4b2e83 55%,#7a4fd1);
+    color:#fff;border-radius:22px;padding:2.4rem;display:flex;flex-wrap:wrap;
+    gap:1.4rem;align-items:center;justify-content:space-between;
+  }
+  .cta h2{margin:0 0 .4rem;font-size:clamp(1.3rem,2.4vw,1.7rem);}
+  .cta p{margin:0;color:#d9d2f2;font-size:.95rem;max-width:38rem;}
+
+  /* 页脚 */
+  footer{background:#140f2b;color:#b9b2d6;padding:2.8rem 0 1.4rem;font-size:.92rem;}
+  footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+  footer ul{list-style:none;margin:0;padding:0;}
+  footer li{margin-bottom:.45rem;}
+  footer a{color:#b9b2d6;}
+  footer a:hover{color:var(--accent-2);}
+  .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8d85b0;}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .grid-4{grid-template-columns:repeat(2,1fr);}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;}
+    .poster-stack{grid-template-columns:1fr 1fr 1fr;}
+    .poster-stack figure:nth-child(3){grid-column:auto;transform:none;}
+    .poster-stack figure:nth-child(1){transform:none;}
+    .metrics{grid-template-columns:repeat(2,1fr);}
+    .community{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    nav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;
+      border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw;
+    }
+    nav.open{display:block;}
+    nav ul{flex-direction:column;gap:.2rem;}
+    nav a{padding:.7rem .6rem;}
+    .burger{display:block;}
+    .split{grid-template-columns:1fr;}
+    .grid-4,.grid-3{grid-template-columns:1fr;}
+    .search{margin-left:0;width:100%;}
+    .search input{width:100%;}
+    .hero{padding:2.4rem 0;}
+    .metrics{grid-template-columns:1fr 1fr;}
+    .cta{padding:1.6rem;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header>
+  <div class="wrap bar">
+    <div class="logo">蜜祧影视<span>MITAO VIDEO</span></div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-controls="nav" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌介绍</a></li>
+        <li><a href="#library">高清片库</a></li>
+        <li><a href="#original">原创短剧</a></li>
+        <li><a href="#quality">画质体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">观众社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="tag-row">
+          <span class="tag">4K HDR 超高清</span>
+          <span class="tag">多端同步观影</span>
+          <span class="tag">正版片库</span>
+        </div>
+        <h1 id="hero-title">蜜祧影视官网：把一整片<em>好剧</em>，装进你的每个夜晚</h1>
+        <p>蜜祧影视以国产剧集、院线电影与自制短剧三大内容线为核心，聚合超两万小时的高清片源。无论是通勤路上的碎片十分钟，还是周末客厅里的整晚长剧，都能在蜜祧影视官网中找到顺手的打开方式。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="ctaBtn">立即体验片库</button>
+          <a class="btn btn-ghost" href="#library">浏览热门剧集</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>2.4 万+</b><small>小时高清正版片源</small></div>
+          <div><b>860 万</b><small>月活跃观影视听众</small></div>
+          <div><b>99.2%</b><small>播放流畅率</small></div>
+        </div>
+      </div>
+      <div class="poster-stack">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="蜜祧影视官网首页主推的都市情感剧集主视觉海报">
+          <figcaption>《长夜有灯》· 都市情感</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="蜜祧影视原创短剧拍摄现场的光影与摄影机画面">
+          <figcaption>原创短剧 · 拍摄现场</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1100&q=70" alt="蜜祧影视影院级放映厅的银幕与坐席环境照片">
+          <figcaption>影院级视听 · 沉浸放映</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="white" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Brand</div>
+        <h2 id="about-title">关于蜜祧影视</h2>
+        <p>蜜祧影视成立于 2019 年，是一家以国产影视内容为核心的数字视听平台。我们相信，好的故事值得更高的画质、更稳的播放与更懂观众的推荐。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎬</div>
+          <h3>正版内容合作</h3>
+          <p>蜜祧影视与多家影视制作机构、版权方建立长期合作，剧集、电影、纪录片、动画全类型覆盖，上线即高清，更新节奏稳定可预期。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📱</div>
+          <h3>多端同步体验</h3>
+          <p>网页端、移动端与电视端共享同一份观看进度。在通勤地铁上看到第三集，回到家打开客厅大屏，蜜祧影视会替你接着往下播。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✨</div>
+          <h3>懂你的推荐引擎</h3>
+          <p>蜜祧影视的推荐系统依据你的观看时长、完播率与收藏偏好做内容分发，减少无效浏览，让你更快遇到下一部想熬夜追完的剧。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="original" aria-labelledby="original-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1000&q=70" alt="蜜祧影视原创短剧团队在片场讨论分镜脚本的工作场景">
+        <figcaption>蜜祧影视原创短剧《小城十七点》，2026 年冬季新作。</figcaption>
+      </figure>
+      <div>
+        <div class="kicker" style="color:var(--brand-2);font-weight:800;letter-spacing:.16em;font-size:.78rem;">ORIGINAL</div>
+        <h2 id="original-title">蜜祧影视原创短剧计划</h2>
+        <p style="color:var(--muted);">从 2023 年起，蜜祧影视每年投入固定预算扶持原创短剧创作。每部作品控制在 8 至 20 集，单集 12 分钟以内，用紧凑的叙事密度讲述普通人身上真实发生的故事。</p>
+        <ul class="list-clean">
+          <li>已上线原创短剧 46 部，累计播放量突破 3.1 亿次。</li>
+          <li>题材覆盖城市职场、返乡青年、家庭关系、悬疑推理四大方向。</li>
+          <li>采用 4K 拍摄与电影级调色流程，单集画面信息量远超同类作品。</li>
+          <li>开放创作者投递通道，蜜祧影视为优质剧本提供制作与发行支持。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="white" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Library</div>
+        <h2 id="library-title">蜜祧影视高清片库</h2>
+        <p>按类型筛选，或直接输入剧名关键词，实时查看蜜祧影视官网当前热播内容。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="片库筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧集">剧集</button>
+        <button class="chip" data-filter="电影">电影</button>
+        <button class="chip" data-filter="短剧">短剧</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索剧名或题材" aria-label="搜索蜜祧影视片库">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-4" id="filmGrid" aria-live="polite">
+        <article class="film" data-type="剧集" data-title="长夜有灯 都市 情感">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=640&q=70" alt="蜜祧影视剧集《长夜有灯》的城市夜景色调剧照"></div>
+          <div class="body">
+            <div class="meta">剧集 · 都市情感</div>
+            <h3>长夜有灯</h3>
+            <p>三十集都市群像剧，讲述一栋老楼里六户人家的冬夜故事。</p>
+            <div class="film-actions">
+              <button class="like" type="button">♡ 赞 <span>128</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="电影" data-title="潮汐之间 悬疑 电影">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=640&q=70&sat=-20" alt="蜜祧影视悬疑电影《潮汐之间》的海岸冷色调海报画面"></div>
+          <div class="body">
+            <div class="meta">电影 · 悬疑</div>
+            <h3>潮汐之间</h3>
+            <p>一座海滨小镇的失踪案，把三位旧友重新拉回十二年前的夏夜。</p>
+            <div class="film-actions">
+              <button class="like" type="button">♡ 赞 <span>204</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="短剧" data-title="小城十七点 短剧 生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=640&q=70" alt="蜜祧影视原创短剧《小城十七点》的傍晚街景剧照"></div>
+          <div class="body">
+            <div class="meta">短剧 · 生活</div>
+            <h3>小城十七点</h3>
+            <p>蜜祧影视原创短剧，十二集单元故事，每集都发生在下午五点。</p>
+            <div class="film-actions">
+              <button class="like" type="button">♡ 赞 <span>96</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="纪录" data-title="手艺人 纪录 文化">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1459183885421-5cc683b8dbba?auto=format&fit=crop&w=640&q=70" alt="蜜祧影视纪录片《手艺人》中木作匠人打磨器物的特写"></div>
+          <div class="body">
+            <div class="meta">纪录 · 文化</div>
+            <h3>手艺人</h3>
+            <p>六集纪录作品，记录六位把一件事做了一辈子的普通匠人。</p>
+            <div class="film-actions">
+              <button class="like" type="button">♡ 赞 <span>71</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="剧集" data-title="春风不渡 剧集 古装">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504457047772-27faf1c00561?auto=format&fit=crop&w=640&q=70" alt="蜜祧影视古装剧集《春风不渡》的庭院场景剧照"></div>
+          <div class="body">
+            <div class="meta">剧集 · 古装</div>
+            <h3>春风不渡</h3>
+            <p>三十六集古装群像，讲一位小城驿丞如何在朝局变动中活下来。</p>
+            <div class="film-actions">
+              <button class="like" type="button">♡ 赞 <span>312</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="电影" data-title="第七次日落 科幻 电影">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="蜜祧影视科幻电影《第七次日落》的银幕光影海报"></div>
+          <div class="body">
+            <div class="meta">电影 · 科幻</div>
+            <h3>第七次日落</h3>
+            <p>一颗行星的日落会重复七次，人类决定只留下一个答案。</p>
+            <div class="film-actions">
+              <button class="like" type="button">♡ 赞 <span>188</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="短剧" data-title="合租房 短剧 都市">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=640&q=70" alt="蜜祧影视原创短剧《合租房》的客厅日常剧照"></div>
+          <div class="body">
+            <div class="meta">短剧 · 都市</div>
+            <h3>合租房</h3>
+            <p>四个陌生人在同一屋檐下，学会了如何把晚饭一起吃。</p>
+            <div class="film-actions">
+              <button class="like" type="button">♡ 赞 <span>143</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-type="纪录" data-title="山海厨房 纪录 美食">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=70" alt="蜜祧影视美食纪录片《山海厨房》中灶台烹制的菜式特写"></div>
+          <div class="body">
+            <div class="meta">纪录 · 美食</div>
+            <h3>山海厨房</h3>
+            <p>沿海与山区之间的食材迁徙，八集讲述中国人餐桌的地理。</p>
+            <div class="film-actions">
+              <button class="like" type="button">♡ 赞 <span>87</span></button>
+              <button class="fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" aria-labelledby="quality-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Quality</div>
+        <h2 id="quality-title">为什么选择蜜祧影视的画质与体验</h2>
+        <p>看剧这件事，画质、流畅度和界面手感缺一不可。蜜祧影视在三个维度上持续投入。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🖥️</div>
+          <h3>自适应码率技术</h3>
+          <p>蜜祧影视采用自适应码率传输，网络波动时自动降低码率而非中断播放，地铁、地下室与公共 Wi-Fi 环境下依然连贯。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎧</div>
+          <h3>环绕声与字幕矩阵</h3>
+          <p>热门剧集提供杜比风格环绕声轨，并配备简体中文、繁体中文、英文三语字幕，方言片段附加注释字幕，照顾不同观众。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⌨️</div>
+          <h3>键盘与手势操控</h3>
+          <p>网页端支持空格暂停、方向键快进与倍速记忆；移动端支持双指缩放字幕、左右滑动调节音量与亮度，操作自然顺手。</p>
+        </article>
+      </div>
+
+      <div class="metrics" style="margin-top:1.8rem;">
+        <div class="metric"><b>4K</b><small>最高支持分辨率</small></div>
+        <div class="metric"><b>0.8s</b><small>平均起播时间</small></div>
+        <div class="metric"><b>6 端</b><small>同步设备数量</small></div>
+        <div class="metric"><b>98%</b><small>订阅用户续费率</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">蜜祧影视官网常见问题</h2>
+        <p>关于会员、观看与内容更新，这里整理了观众最常问到的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="qa">
+          <button type="button" aria-expanded="false">蜜祧影视官网是否支持免费观看？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="a"><p>蜜祧影视提供免费与会员两种模式。部分电影与纪录作品免费开放，热门剧集按更新进度提供免费试看，会员可解锁全部正版内容与 4K 画质，并免除片头广告。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">观看进度能在手机和电视之间同步吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="a"><p>可以。使用同一账号登录后，蜜祧影视会记录你在每部作品中的播放位置、倍速与字幕偏好，最多支持六个终端同时同步，换设备无需重新找回进度。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">片库多久更新一次？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="a"><p>蜜祧影视的剧集按国内播出节奏实时跟播，通常在正片上线后三十分钟内完成转码与上线；电影类内容集中在每周二、周五更新，原创短剧则以周更形式每周五上线两集。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">如何收藏想看的剧，并接收更新提醒？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="a"><p>点击作品卡片上的“收藏”按钮即可加入个人追剧清单，按钮状态会即时切换。新集上线时，蜜祧影视会在网页端消息中心与移动端推送提醒，你也可以在清单中手动设置静默时段。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">创作者可以把作品投稿给蜜祧影视吗？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="a"><p>可以。蜜祧影视每月开放一次原创短剧与纪录片题材的稿件征集，提交脚本大纲与样片后，内容团队会在十五个工作日内反馈评估结果，入选项目可获得制作资金与宣发资源支持。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="community-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Community</div>
+        <h2 id="community-title">观众社区与最新动态</h2>
+        <p>来自蜜祧影视真实观众的评价，以及平台近期值得关注的更新消息。</p>
+      </div>
+      <div class="community">
+        <div>
+          <div class="cmt">
+            <header><span class="avatar">林</span><strong>林一舟</strong><time datetime="2026-12-02">2026-12-02</time></header>
+            <p>《长夜有灯》是今年在蜜祧影视追得最舒服的一部。画面很稳，冬天看这种暖色调的群像剧特别合适。第五集楼道那段长镜头，我在评论区反复看了好几遍。</p>
+          </div>
+          <div class="cmt">
+            <header><span class="avatar">周</span><strong>周晓雾</strong><time datetime="2026-12-01">2026-12-01</time></header>
+            <p>蜜祧影视的原创短剧是我最近的通勤伴侣。每集不到十二分钟，一集一个故事，到站刚好结束，不会有那种“卡在半途下车”的难受。</p>
+          </div>
+          <div class="cmt more-cmt">
+            <header><span class="avatar">陈</span><strong>陈拾光</strong><time datetime="2026-11-29">2026-11-29</time></header>
+            <p>自适码率这个功能真的救过我，地铁过隧道那一段居然没断。希望蜜祧影视多上点纪录类内容，山海厨房那种我一次能看三集。</p>
+          </div>
+          <div class="cmt more-cmt">
+            <header><span class="avatar">沈</span><strong>沈于归</strong><time datetime="2026-11-27">2026-11-27</time></header>
+            <p>把《春风不渡》投到客厅大屏看，人物服饰的纹样清晰得让人意外。蜜祧影视的 4K 版本确实值这个会员费。</p>
+          </div>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.9rem;">
+            <button class="btn btn-primary" type="button" id="moreCmtBtn" style="padding:.6rem 1.3rem;font-size:.9rem;">展开更多评价</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn" style="padding:.6rem 1.3rem;font-size:.9rem;color:var(--brand);border-color:var(--line);background:#fff;">分享给朋友</button>
+          </div>
+        </div>
+        <aside class="card" aria-label="蜜祧影视最新资讯">
+          <h3>蜜祧影视 · 近期动态</h3>
+          <ul class="list-clean" style="margin-top:.8rem;">
+            <li>12 月 5 日：《小城十七点》第二季上线，共十二集。</li>
+            <li>12 月 10 日：蜜祧影视会员开放“家庭账号”，最多六人共用。</li>
+            <li>12 月 18 日：《手艺人》第一季 4K 修复版重制上线。</li>
+            <li>12 月 25 日：年度片单发布，公布 2027 年原创计划。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>今晚，从一部剧开始</h2>
+          <p>注册蜜祧影视官网账号，即刻拥有两万小时高清正版片源、跨端同步进度与个性化追剧清单。</p>
+        </div>
+        <button class="btn btn-primary" type="button" id="ctaBtn2">免费开启观看</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>蜜祧影视</h3>
+        <p style="margin:0;">蜜祧影视官网是面向中文观众的数字视听平台，专注国产剧集、院线电影与原创短剧的高清在线观看，持续以正版内容与稳定体验服务每一位观众。</p>
+      </div>
+      <div>
+        <h3>内容频道</h3>
+        <ul>
+          <li><a href="#library">高清片库</a></li>
+          <li><a href="#original">原创短剧</a></li>
+          <li><a href="#quality">画质与音效</a></li>
+          <li><a href="#community">观众社区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助中心</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">会员权益</a></li>
+          <li><a href="#faq">播放设备</a></li>
+          <li><a href="#faq">创作者投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul>
+          <li>合作邮箱：partner@mitao-video.example</li>
+          <li>客服时间：每日 9:00 - 22:00</li>
+          <li><a href="#main">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 蜜祧影视 保留所有权利</span>
+      <span>蜜祧影视官网 · 高清在线观看 · 多端同步</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"蜜祧影视",
+  "alternateName":"蜜祧影视官网",
+  "url":"https://www.mitao-video.example/",
+  "description":"蜜祧影视官网，提供国产剧集、院线电影与原创短剧的高清在线观看与多端同步观影服务。",
+  "foundingDate":"2019",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"partner@mitao-video.example",
+    "availableLanguage":["zh-CN"]
+  },
+  "sameAs":["https://www.mitao-video.example/library"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"蜜祧影视官网是否支持免费观看？","acceptedAnswer":{"@type":"Answer","text":"蜜祧影视提供免费与会员两种模式，部分电影与纪录作品免费开放，会员可解锁全部正版内容与4K画质。"}},
+    {"@type":"Question","name":"观看进度能在手机和电视之间同步吗？","acceptedAnswer":{"@type":"Answer","text":"使用同一账号登录后，蜜祧影视会记录播放位置、倍速与字幕偏好，最多支持六个终端同步。"}},
+    {"@type":"Question","name":"片库多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"剧集跟播实时上线，电影每周二、周五更新，原创短剧每周五上线两集。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.textContent = '☰';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140, current = '';
+    links.forEach(function(l){
+      var id = l.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    links.forEach(function(l){
+      l.classList.toggle('active', l.getAttribute('href') === '#' + current);
+    });
+    totop.classList.toggle('show', window.scrollY > 500);
+  });
+
+  // Toast
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var films = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .film'));
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    films.forEach(function(f){
+      var typeOk = (activeFilter === 'all') || (f.dataset.type === activeFilter);
+      var kwOk = !kw || f.dataset.title.toLowerCase().indexOf(kw) > -1;
+      var ok = typeOk && kwOk;
+      f.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = document.getElementById('emptyMsg');
+    if(!shown && !empty){
+      empty = document.createElement('p');
+      empty.id = 'emptyMsg';
+      empty.className = 'empty';
+      empty.textContent = '没有找到匹配的内容，试试其他关键词或切换分类。';
+      document.getElementById('filmGrid').appendChild(empty);
+    } else if(shown && empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('on'); });
+      c.classList.add('on');
+      activeFilter = c.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ applyFilter(); } });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        span.textContent = n - 1;
+        btn.innerHTML = '♡ 赞 <span>' + (n - 1) + '</span>';
+      }else{
+        btn.classList.add('on');
+        btn.innerHTML = '♥ 已赞 <span>' + (n + 1) + '</span>';
+        showToast('已为这部作品点赞');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入追剧清单' : '已从追剧清单移除');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('#faqList .qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var open = qa.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 展开更多评价
+  var moreBtn = document.getElementById('moreCmtBtn');
+  moreBtn.addEventListener('click', function(){
+    var hidden = document.querySelectorAll('.more-cmt');
+    var showing = hidden[0] && hidden[0].classList.contains('show');
+    hidden.forEach(function(el){ el.classList.toggle('show', !showing); });
+    moreBtn.textContent = showing ? '展开更多评价' : '收起评价';
+    moreBtn.classList.toggle('btn-primary', showing);
+    moreBtn.classList.toggle('btn-ghost', !showing);
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给朋友吧');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    }else{
+      showToast('分享链接：' + url);
+    }
+  });
+
+  // CTA
+  function ctaAction(){
+    showToast('请前往蜜祧影视官网片库页开启观看');
+    document.getElementById('library').scrollIntoView({behavior:'smooth'});
+  }
+  document.getElementById('ctaBtn').addEventListener('click', ctaAction);
+  document.getElementById('ctaBtn2').addEventListener('click', ctaAction);
+
+  // 回到顶部
+  var totop = document.getElementById('totop');
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
