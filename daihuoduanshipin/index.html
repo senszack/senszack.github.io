@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>带货短视频模板_高转化口播脚本模板_电商短视频分镜模板</title>
+<meta name="description" content="星潮模板库提供带货短视频模板，涵盖口播脚本、分镜、商品卖点字幕与爆款标题模板，支持筛选、收藏与点赞，帮助电商团队快速产出高转化短视频。">
+<meta name="keywords" content="带货短视频模板,口播脚本模板,电商短视频分镜模板,爆款标题模板,短视频卖点文案模板">
+<meta name="author" content="星潮模板库">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="带货短视频模板_高转化口播脚本模板_电商短视频分镜模板">
+<meta property="og:description" content="星潮模板库提供带货短视频模板，涵盖口播脚本、分镜、商品卖点字幕与爆款标题模板，帮助电商团队快速产出高转化短视频。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b2233;
+  --ink-2:#3a4460;
+  --muted:#5f6b85;
+  --line:#dfe4ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --primary:#3b58e0;
+  --primary-d:#2b41b8;
+  --accent:#f2a03d;
+  --accent-soft:#fff3e0;
+  --teal:#17a394;
+  --shadow:0 10px 30px rgba(27,34,51,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1rem + .1vw,16px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:12px;top:12px}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,252,.92);
+  backdrop-filter:saturate(1.2) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,1.4vw,1.25rem);
+  color:var(--ink);letter-spacing:.02em;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--teal));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:700;
+  line-height:1.1;text-align:center;
+}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .7rem;border-radius:10px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;
+}
+.nav-links a:hover{background:#e9edfa;color:var(--primary-d);text-decoration:none}
+.nav-links a.active{background:var(--primary);color:#fff}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;font-size:.95rem;
+  color:var(--ink);font-weight:600;
+}
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 500px at 12% -10%,rgba(59,88,224,.16),transparent 60%),
+    radial-gradient(900px 420px at 92% 8%,rgba(23,163,148,.16),transparent 62%),
+    linear-gradient(180deg,#eef1fb 0%,var(--bg) 100%);
+  padding:clamp(2rem,6vw,3.6rem) 0 clamp(1.6rem,4vw,2.6rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,2.8rem);align-items:center;
+}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.8rem;font-weight:700;color:var(--primary-d);
+  letter-spacing:.06em;
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.25;margin:.9rem 0 .7rem;
+  letter-spacing:-.01em;
+}
+h1 mark{background:linear-gradient(transparent 62%,rgba(242,160,61,.55) 62%);color:inherit}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,1.2vw,1.08rem);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  border-radius:12px;padding:.72rem 1.25rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(59,88,224,.28)}
+.btn-primary:hover{background:var(--primary-d)}
+.btn-ghost{background:#fff;color:var(--primary-d);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);box-shadow:var(--shadow)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.8rem}
+.hero-stats div{min-width:110px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--primary-d);line-height:1.2}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;right:14px;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.7rem .9rem;
+  font-size:.85rem;color:var(--ink-2);display:flex;gap:.6rem;align-items:center;
+  box-shadow:0 6px 18px rgba(27,34,51,.14);
+}
+.hero-badge strong{color:var(--primary-d)}
+
+/* Sections */
+section{padding:clamp(2.2rem,5.5vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(1.2rem,3vw,2rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.35;margin:.4rem 0 .6rem}
+h3{font-size:clamp(1.05rem,1.6vw,1.18rem);line-height:1.4;margin:0 0 .5rem}
+.section-head p{color:var(--muted);margin:0}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.tag{
+  font-size:.82rem;font-weight:700;color:var(--primary-d);
+  background:#e8ecfb;border-radius:999px;padding:.28rem .8rem;border:1px solid #d6ddf8;
+}
+
+/* Template cards */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-d)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+  border:1px solid var(--line);border-radius:12px;background:#fff;padding:.28rem .35rem .28rem .8rem;
+  align-items:center;min-width:230px;flex:1 1 230px;max-width:340px;
+}
+.search-box input{border:0;outline:0;background:transparent;font:inherit;color:var(--ink);width:100%;padding:.4rem 0}
+.search-box input::placeholder{color:#95a0b6}
+.search-box button{
+  border:0;background:var(--accent);color:#3d2a08;font-weight:700;
+  border-radius:9px;padding:.42rem .8rem;cursor:pointer;font-size:.85rem;
+}
+.search-box button:hover{filter:brightness(.96)}
+.result-hint{font-size:.86rem;color:var(--muted);margin:.2rem 0 1.1rem}
+.card-grid{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d3f5}
+.card-media{position:relative}
+.card-media img{aspect-ratio:16/10;object-fit:cover;background:#e9eef8}
+.card-tag{
+  position:absolute;left:10px;top:10px;background:rgba(27,34,51,.82);color:#fff;
+  font-size:.75rem;font-weight:700;border-radius:8px;padding:.2rem .55rem;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.card-meta{font-size:.8rem;color:#7c87a0;display:flex;gap:.7rem;flex-wrap:wrap}
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.4rem;flex-wrap:wrap;
+}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.36rem .7rem;font-size:.83rem;font-weight:700;color:var(--ink-2);cursor:pointer;
+  transition:all .16s ease;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-d)}
+.act.liked{background:#ffecec;border-color:#ffc9c9;color:#c0392b}
+.act.saved{background:var(--accent-soft);border-color:#f7cf98;color:#a25b06}
+.act svg{width:15px;height:15px;fill:currentColor}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* Feature strip */
+.feature-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.15rem;box-shadow:0 4px 14px rgba(27,34,51,.04);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.feature:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.feature .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:#e8ecfb;color:var(--primary-d);font-weight:800;margin-bottom:.6rem;
+}
+.feature p{color:var(--muted);font-size:.92rem;margin:.3rem 0 0}
+
+/* Steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));counter-reset:s}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.15rem 1.2rem;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:.8rem;font-weight:800;color:var(--primary);
+  background:#e8ecfb;border-radius:8px;padding:.16rem .5rem;display:inline-block;margin-bottom:.6rem;
+}
+.step p{margin:.35rem 0 0;color:var(--muted);font-size:.92rem}
+
+/* Case / analysis */
+.case-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,2.4rem);align-items:center}
+@media (max-width:880px){.case-layout{grid-template-columns:1fr}}
+.case-layout img{border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.case-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.75rem}
+.case-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  display:flex;gap:.7rem;font-size:.93rem;color:var(--ink-2);
+}
+.case-list li b{color:var(--primary-d);flex:0 0 auto}
+.case-list li span{color:var(--muted)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;background:none;border:0;font:inherit;font-weight:700;color:var(--ink);
+  text-align:left;padding:1rem 1.1rem;cursor:pointer;display:flex;gap:.9rem;align-items:flex-start;
+}
+.faq-q:hover{background:#f7f9fe}
+.faq-q .ico{margin-left:auto;color:var(--primary);font-size:1.1rem;line-height:1;transition:transform .2s ease;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.93rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* Community */
+.community{
+  background:linear-gradient(135deg,#1f2a54,#28407f);
+  color:#eaf0ff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.2rem,3.5vw,2.2rem);align-items:center;
+}
+@media (max-width:860px){.community{grid-template-columns:1fr}}
+.community h2{color:#fff;margin-top:0}
+.community p{color:#c3d0f5}
+.community img{border-radius:16px;border:1px solid rgba(255,255,255,.16);aspect-ratio:16/10;object-fit:cover}
+.community .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.community .btn-ghost:hover{background:rgba(255,255,255,.18)}
+
+/* Author popover */
+.author-box{position:fixed;inset:0;background:rgba(20,26,42,.5);display:none;place-items:center;z-index:80;padding:4vw}
+.author-box.open{display:grid}
+.author-card{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(15,20,35,.3);
+}
+.author-card h3{margin-top:0}
+.author-card p{color:var(--muted);font-size:.93rem}
+.author-close{
+  margin-top:1rem;width:100%;background:var(--primary);color:#fff;border:0;
+  border-radius:11px;padding:.7rem;font-weight:700;font-size:.95rem;cursor:pointer;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;border-radius:12px;padding:.7rem 1.2rem;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(59,88,224,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:70;font-size:1.1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* Footer */
+footer{background:#171e2f;color:#c7d0e6;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:#{}}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:780px){.footer-grid{grid-template-columns:1fr}}
+footer h3{color:#fff;font-size:1rem}
+footer p{color:#9aa7c4;font-size:.9rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#c7d0e6;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8b98b8;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="星潮模板库首页">
+      <span class="logo-mark">星潮<br>模板</span>
+      <span>星潮模板库</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#templates">模板库</a></li>
+        <li><a href="#value">模板价值</a></li>
+        <li><a href="#method">使用流程</a></li>
+        <li><a href="#case">案例解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">电商内容 · 2026 年度模板体系</span>
+        <h1>带货短视频模板，让每条视频更快进入<mark>高转化结构</mark></h1>
+        <p class="lead">星潮模板库围绕带货短视频模板，整理了口播脚本、镜头分镜、卖点字幕、爆款标题与评论区引导五类可直接套用的结构。无论你是专注本地生活门店、服饰鞋包，还是家居日用与食品生鲜，都能在模板库里找到匹配的带货短视频模板，减少从零写脚本的时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#templates">浏览带货短视频模板</a>
+          <a class="btn btn-ghost" href="#method">查看拍摄与剪辑流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>320+</b><span>可编辑模板结构</span></div>
+          <div><b>18</b><span>细分类目适配</span></div>
+          <div><b>4.6×</b><span>脚本产出效率提升</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&q=70" alt="内容创作者在拍摄带货短视频时调整手机与补光灯，桌面摆放商品与脚本卡片" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge"><strong>模板要点</strong> 3 秒钩子 · 卖点排序 · 行动引导</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="templates">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">模板库</span>
+        <h2>按场景挑选合适的带货短视频模板</h2>
+        <p>下面每一套带货短视频模板都标注了适用类目、时长建议与核心结构。你可以先用标签筛选，再输入关键词搜索，找到最贴近当前商品与账号定位的口播脚本模板。</p>
+        <div class="tag-row">
+          <span class="tag">口播脚本模板</span>
+          <span class="tag">分镜模板</span>
+          <span class="tag">标题模板</span>
+          <span class="tag">字幕模板</span>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="口播">口播</button>
+        <button class="chip" data-tag="分镜">分镜</button>
+        <button class="chip" data-tag="标题">标题</button>
+        <button class="chip" data-tag="字幕">字幕</button>
+        <button class="chip" data-tag="引导">评论引导</button>
+        <label class="search-box" for="searchInput">
+          <input id="searchInput" type="search" placeholder="搜索带货短视频模板，如 口播 / 家居" aria-label="搜索模板">
+          <button type="button" id="searchBtn">筛选</button>
+        </label>
+      </div>
+      <p class="result-hint" id="resultHint">共展示 6 套带货短视频模板</p>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="口播" data-key="新手口播 卖点开场 三秒钩子 美妆 家居">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=70" alt="主播手持美妆产品在自然光下面向镜头进行口播，桌面整齐摆放多支试用装" width="800" height="500" loading="lazy">
+            <span class="card-tag">口播模板</span>
+          </div>
+          <div class="card-body">
+            <h3>三秒钩子口播模板</h3>
+            <p>开场用一句反常识提问抓注意力，中段按痛点、成分、对比三段推进，结尾给出明确购买动作，适合美妆与个护类带货短视频模板。</p>
+            <div class="card-meta"><span>时长 28 秒</span><span>镜头 5 个</span><span>适配 美妆 / 个护</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-label="点赞这套模板"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5.2 5.2 0 0 1 9-5 5.2 5.2 0 0 1 9 5c-2 4.5-9 9-9 9z"/></svg><span class="like-count">128</span></button>
+              <button class="act save" type="button" aria-label="收藏这套模板"><svg viewBox="0 0 24 24"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="分镜" data-key="家居 分镜 特写 场景 运镜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=70" alt="家居收纳场景的短视频分镜拍摄现场，摄影师用三脚架俯拍桌面收纳盒细节" width="800" height="500" loading="lazy">
+            <span class="card-tag">分镜模板</span>
+          </div>
+          <div class="card-body">
+            <h3>家居场景六镜分镜模板</h3>
+            <p>以全景交代使用环境，再用特写展示材质与收纳效果，最后一镜回到人物，形成完整叙事，是家居日用类带货短视频模板中复用率最高的一套。</p>
+            <div class="card-meta"><span>时长 35 秒</span><span>镜头 6 个</span><span>适配 家居 / 收纳</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-label="点赞这套模板"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5.2 5.2 0 0 1 9-5 5.2 5.2 0 0 1 9 5c-2 4.5-9 9-9 9z"/></svg><span class="like-count">96</span></button>
+              <button class="act save" type="button" aria-label="收藏这套模板"><svg viewBox="0 0 24 24"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="标题" data-key="标题 爆款 食品 生鲜 促单">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="食品生鲜短视频拍摄中，桌面上摆放新鲜果蔬与写好的爆款标题卡片" width="800" height="500" loading="lazy">
+            <span class="card-tag">标题模板</span>
+          </div>
+          <div class="card-body">
+            <h3>爆款标题公式模板</h3>
+            <p>整理数字对比、结果前置、场景代入三类标题结构，配合封面字与字幕位置建议，帮助食品生鲜类账号提升搜索与推荐曝光。</p>
+            <div class="card-meta"><span>标题 12 组</span><span>封面 4 式</span><span>适配 食品 / 生鲜</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-label="点赞这套模板"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5.2 5.2 0 0 1 9-5 5.2 5.2 0 0 1 9 5c-2 4.5-9 9-9 9z"/></svg><span class="like-count">153</span></button>
+              <button class="act save" type="button" aria-label="收藏这套模板"><svg viewBox="0 0 24 24"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="字幕" data-key="字幕 卖点 服饰 穿搭 价格 ">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="服饰穿搭短视频后期剪辑界面，屏幕上是商品卖点字幕条与价格贴片" width="800" height="500" loading="lazy">
+            <span class="card-tag">字幕模板</span>
+          </div>
+          <div class="card-body">
+            <h3>卖点字幕贴片模板</h3>
+            <p>把面料、版型、尺码建议拆成短句字幕，按节奏逐条出现，避免大段文字堆叠，让服饰鞋包带货短视频模板的画面信息保持清晰。</p>
+            <div class="card-meta"><span>字幕条 8 组</span><span>节奏 2.5 秒</span><span>适配 服饰 / 鞋包</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-label="点赞这套模板"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5.2 5.2 0 0 1 9-5 5.2 5.2 0 0 1 9 5c-2 4.5-9 9-9 9z"/></svg><span class="like-count">74</span></button>
+              <button class="act save" type="button" aria-label="收藏这套模板"><svg viewBox="0 0 24 24"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="引导" data-key="评论引导 私域 门店 本地生活 互动">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="本地生活门店短视频拍摄，店员在柜台前用手机展示评论区引导话术" width="800" height="500" loading="lazy">
+            <span class="card-tag">评论引导</span>
+          </div>
+          <div class="card-body">
+            <h3>评论区引导话术模板</h3>
+            <p>针对本地生活门店与到店核销场景，设计置顶评论、关键词回复与私信承接三段话术，配合带货短视频模板形成完整转化路径。</p>
+            <div class="card-meta"><span>话术 9 条</span><span>承接 3 步</span><span>适配 本地生活</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-label="点赞这套模板"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5.2 5.2 0 0 1 9-5 5.2 5.2 0 0 1 9 5c-2 4.5-9 9-9 9z"/></svg><span class="like-count">61</span></button>
+              <button class="act save" type="button" aria-label="收藏这套模板"><svg viewBox="0 0 24 24"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="口播" data-key="口播 对比 数码 3C 测评 结构">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="数码产品短视频拍摄，两台设备并排摆放进行对比口播演示" width="800" height="500" loading="lazy">
+            <span class="card-tag">口播模板</span>
+          </div>
+          <div class="card-body">
+            <h3>对比型口播脚本模板</h3>
+            <p>用前后对比与参数拆解建立信任感，中段安排一个实测动作，结尾回收价格信息，适合数码与 3C 配件类带货短视频模板。</p>
+            <div class="card-meta"><span>时长 40 秒</span><span>实测 2 处</span><span>适配 数码 / 3C</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-label="点赞这套模板"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5.2 5.2 0 0 1 9-5 5.2 5.2 0 0 1 9 5c-2 4.5-9 9-9 9z"/></svg><span class="like-count">118</span></button>
+              <button class="act save" type="button" aria-label="收藏这套模板"><svg viewBox="0 0 24 24"><path d="M6 2h12a1 1 0 0 1 1 1v19l-7-4-7 4V3a1 1 0 0 1 1-1z"/></svg><span class="save-text">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">模板价值</span>
+        <h2>为什么团队更愿意用成套的带货短视频模板</h2>
+        <p>单条视频靠灵感，批量视频靠结构。带货短视频模板把已验证的表达顺序沉淀下来，让新人也能按节奏完成脚本、拍摄与剪辑。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <span class="num">01</span>
+          <h3>降低脚本沟通成本</h3>
+          <p>口播脚本模板明确每句话承担的任务，运营、主播与剪辑在同一份结构上协作，减少反复改稿。带货短视频模板把“说什么、给谁看、看多久”提前写清。</p>
+        </div>
+        <div class="feature">
+          <span class="num">02</span>
+          <h3>稳定前 3 秒留存</h3>
+          <p>模板内置钩子句式与画面动作提示，避免开场铺陈过长。多数账号在使用带货短视频模板后，前 3 秒跳出明显下降。</p>
+        </div>
+        <div class="feature">
+          <span class="num">03</span>
+          <h3>卖点表达更可比较</h3>
+          <p>同一类目下使用一致的分镜结构，便于做 A/B 对比，判断究竟是标题、卖点顺序还是字幕节奏影响了转化，而不必凭感觉判断。</p>
+        </div>
+        <div class="feature">
+          <span class="num">04</span>
+          <h3>方便批量复制与改编</h3>
+          <p>模板由模块组成，换品时只需替换卖点与价格模块，拍摄清单可以整段沿用，让带货短视频模板真正适配矩阵账号的日常更新。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">使用流程</span>
+        <h2>四步把模板变成一条可发布的短视频</h2>
+        <p>从选模板到发布复盘的完整路径，适用于新手账号与成熟团队。建议第一次使用时先完整走通一遍，再根据数据回调节奏。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确定商品与人群</h3>
+          <p>先写下商品最想解决的一个具体问题，以及购买者当时所处的场景。人群越具体，后续选择的带货短视频模板就越接近有效结构。</p>
+        </div>
+        <div class="step">
+          <h3>匹配并改写脚本</h3>
+          <p>在模板库中按类目和标签筛选，选出最接近的口播脚本模板，把产品信息填入对应模块，保留原有节奏，不要随意打乱句子顺序。</p>
+        </div>
+        <div class="step">
+          <h3>按分镜表拍摄</h3>
+          <p>把分镜模板打印或放在手机旁，每个镜头对应一个动作和一个信息点，减少补拍。特写镜头优先保证对焦与光线，保证商品细节清晰。</p>
+        </div>
+        <div class="step">
+          <h3>发布后对照数据复盘</h3>
+          <p>关注 3 秒留存、平均播放时长与商品点击三项指标，判断问题出在钩子、卖点还是引导环节，再回到模板库更换对应模块。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="case">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">案例解析</span>
+        <h2>一套家居日用品带货短视频模板的实际表现</h2>
+        <p>同样一件收纳产品，用不同结构拍摄，效果差异往往来自顺序而非画面精美程度。以下为模板调整前后的对比记录。</p>
+      </div>
+      <div class="case-layout">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=70" alt="家居收纳类带货短视频的拍摄现场，桌面摆放收纳产品与灯光设备" width="1000" height="750" loading="lazy">
+        <div>
+          <h3>从常见的“先介绍再展示”改为“先展示结果再解释”</h3>
+          <p>原视频前 10 秒都在描述产品材质，观众在看不到使用效果前已经划走。调整后，开头直接展示收纳前后的对比画面，再回到材质与尺寸说明，观看完整度提升明显。</p>
+          <ul class="case-list">
+            <li><b>钩子</b><span>把“凌乱桌面”与“整齐抽屉”用同一机位前后对比，一句话说明结果。</span></li>
+            <li><b>卖点</b><span>只保留可折叠、可叠放、承重三个信息点，其余参数放进字幕角标。</span></li>
+            <li><b>引导</b><span>结尾提示评论区留言尺寸，由客服统一回复，减少无效私信。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于带货短视频模板的常见疑问</h2>
+        <p>以下问题来自日常咨询，涉及模板使用方式、类目适配与团队协作。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>没有拍摄经验，能直接使用带货短视频模板吗？</span><span class="ico">＋</span></button>
+          <div class="faq-a" hidden>可以。模板已经拆成口播内容、镜头顺序与字幕提示三部分，按顺序执行即可。建议第一支视频保持镜头简单，把注意力放在前 3 秒的表达上，熟悉结构后再增加运镜与转场。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>同一套模板可以用于多个类目吗？</span><span class="ico">＋</span></button>
+          <div class="faq-a" hidden>结构可以复用，但卖点顺序需要调整。食品类强调新鲜与食用场景，数码类强调对比与实测，服饰类强调上身效果与尺码参考。建议先用标签筛选到相近类目的模板，再做局部替换。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>团队多人协作时如何避免脚本风格不统一？</span><span class="ico">＋</span></button>
+          <div class="faq-a" hidden>固定使用同一套带货短视频模板作为基底，并约定字数上限与镜头数量。新人只需填写模块内容，审核时对照模板检查钩子、卖点与引导是否齐全，能显著减少来回修改。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>模板里的标题结构需要每条都换吗？</span><span class="ico">＋</span></button>
+          <div class="faq-a" hidden>标题结构可以稳定，但关键词要轮换。数字、场景与人群词交替使用，既能保持账号识别度，也避免同一表达反复出现导致内容重复。建议每周统计一次标题表现的差异。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>使用模板后数据不好，应该先改哪一部分？</span><span class="ico">＋</span></button>
+          <div class="faq-a" hidden>先看 3 秒留存，如果低，调整开场钩子与首帧画面；如果留存正常但播放时长短，调整卖点叙述顺序；如果观看完整但没有点击，重点调整结尾的行动引导与价格呈现方式。</div>
+        </div>
+      </div>
+      <div class="card-actions" style="margin-top:1.2rem">
+        <button class="act" type="button" id="authorBtn">查看模板整理团队信息</button>
+        <button class="act" type="button" id="copyBtn">复制本页链接</button>
+        <button class="act" type="button" id="shareBtn">分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="community">
+        <div>
+          <h2>加入带货短视频模板共建社群</h2>
+          <p>每周我们会整理一批新的口播脚本模板与分镜结构，并附上类目适配说明。社群内可以直接提问模板改写方式，也可以提交自己验证过的结构，供其他创作者参考。</p>
+          <p>如果你正在经营门店账号或电商店铺，可以先从模板库下载基础版，再按社群建议逐步调整。模板不是限制，而是让表达更快接近有效结构。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" id="joinBtn">申请加入社群</button>
+            <a class="btn btn-ghost" href="#templates">先看模板库</a>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="内容团队围坐讨论带货短视频模板改写方案，桌面上放着分镜表与笔记本电脑" width="1000" height="625" loading="lazy">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>星潮模板库</h3>
+        <p>专注带货短视频模板的口播脚本模板、分镜模板与标题模板整理，帮助电商团队与本地生活商家稳定产出内容。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#templates">带货短视频模板库</a></li>
+          <li><a href="#value">模板价值说明</a></li>
+          <li><a href="#method">使用流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#templates">口播脚本模板</a></li>
+          <li><a href="#templates">电商短视频分镜模板</a></li>
+          <li><a href="#templates">爆款标题模板</a></li>
+          <li><a href="#templates">评论区引导话术</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星潮模板库 · 带货短视频模板内容库</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="author-box" id="authorBox" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="author-card">
+    <h3 id="authorTitle">模板整理团队</h3>
+    <p>星潮模板库内容组由电商运营、短视频编导与剪辑师组成，长期跟踪带货短视频模板的实际投放表现，负责对每一套口播脚本模板与分镜模板做类目适配与节奏校对。</p>
+    <p>团队的工作方式很简单：把稳定有效的表达顺序整理成模板，把失效的部分及时标注出来，让使用者少走弯路。</p>
+    <button class="author-close" type="button" id="authorClose">关闭</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"星潮模板库",
+      "url":"https://example.com/",
+      "description":"提供带货短视频模板、口播脚本模板与电商短视频分镜模板的内容库",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://example.com/#brand",
+      "name":"星潮模板库",
+      "description":"专注带货短视频模板整理的品牌内容站点"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"没有拍摄经验，能直接使用带货短视频模板吗？","acceptedAnswer":{"@type":"Answer","text":"可以。模板已拆成口播内容、镜头顺序与字幕提示，按顺序执行即可。"}},
+        {"@type":"Question","name":"同一套模板可以用于多个类目吗？","acceptedAnswer":{"@type":"Answer","text":"结构可复用，但卖点顺序需要按类目调整，建议先筛选相近类目的模板再替换。"}},
+        {"@type":"Question","name":"团队多人协作时如何避免脚本风格不统一？","acceptedAnswer":{"@type":"Answer","text":"固定使用同一套带货短视频模板作为基底，约定字数上限与镜头数量，审核时对照模板检查模块完整性。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = card.getAttribute('data-key') + ' ' + card.textContent;
+      var matchTag = (activeTag === 'all' || tag === activeTag);
+      var matchKw = (!kw || key.toLowerCase().indexOf(kw) !== -1);
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultHint.textContent = visible > 0
+      ? '共展示 ' + visible + ' 套带货短视频模板'
+      : '没有匹配的模板，试试“口播”“分镜”“家居”等关键词';
+    var empty = document.getElementById('emptyHint');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyHint';
+        empty.className = 'empty';
+        empty.textContent = '暂未找到符合条件的带货短视频模板，请更换筛选标签或关键词。';
+        document.getElementById('cardGrid').appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选带货短视频模板');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞这套带货短视频模板' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.querySelector('.save-text').textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏，稍后可在模板库查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.hidden = !open;
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var authorBox = document.getElementById('authorBox');
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    authorBox.classList.add('open');
+  });
+  document.getElementById('authorClose').addEventListener('click', function(){
+    authorBox.classList.remove('open');
+  });
+  authorBox.addEventListener('click', function(e){
+    if(e.target === authorBox) authorBox.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') authorBox.classList.remove('open');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同事');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示，把本页发给团队即可查看模板');
+  });
+
+  /* 社群入口 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('已记录申请，我们会通过站内消息发送社群入口');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
