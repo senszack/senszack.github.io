@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日爆料大赛_原创爆料有奖活动_粉丝投稿大赛</title>
+<meta name="description" content="每日爆料大赛是面向普通用户的原创爆料投稿大赛，每日更新话题与榜单，参与爆料挑战、粉丝投稿与创意征集，赢取赛程积分与荣誉徽章。">
+<meta name="keywords" content="每日爆料大赛,原创爆料,爆料投稿,有奖活动,创意征集,粉丝投稿">
+<meta name="theme-color" content="#1d4e4a">
+<link rel="canonical" href="https://www.baoliaodasai.example/">
+<meta property="og:title" content="每日爆料大赛_原创爆料有奖活动_粉丝投稿大赛">
+<meta property="og:description" content="每日爆料大赛：每日话题、原创爆料投稿、赛程积分与荣誉徽章，人人可参与的创意征集活动。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "每日爆料大赛",
+  "alternateName": ["每日爆料大赛官网", "爆料大赛"],
+  "url": "https://www.baoliaodasai.example/",
+  "description": "每日爆料大赛是面向普通用户的原创爆料投稿大赛，每日更新话题、赛程、榜单与荣誉徽章。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "每日爆料大赛组委会",
+    "logo": "https://www.baoliaodasai.example/logo.svg"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.baoliaodasai.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --c-primary:#1d4e4a;
+  --c-primary-soft:#2c6b64;
+  --c-accent:#e2743a;
+  --c-accent-soft:#f2a06a;
+  --c-ink:#16232a;
+  --c-ink-2:#3a4a52;
+  --c-line:#d8e1de;
+  --c-bg:#f4f7f5;
+  --c-card:#ffffff;
+  --c-tint:#e6f0ed;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(22,35,42,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  font-size:clamp(15px,.92rem + .3vw,17px);
+  line-height:1.75;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary-soft);text-decoration:none}
+a:hover{color:var(--c-accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--c-accent-soft);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem);color:var(--c-primary)}
+h3{font-size:clamp(1.08rem,1rem + .5vw,1.3rem);color:var(--c-ink)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.topbar{background:var(--c-primary);color:#eaf3f0;font-size:.82rem}
+.topbar .wrap{display:flex;gap:1rem;justify-content:space-between;align-items:center;min-height:38px;flex-wrap:wrap}
+.topbar strong{color:#fff}
+.site-header{position:sticky;top:0;z-index:60;background:rgba(244,247,245,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--c-line)}
+.nav-row{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--c-primary);letter-spacing:.02em}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--c-primary),var(--c-accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700}
+.nav-toggle{margin-left:auto;display:none;border:1px solid var(--c-line);background:var(--c-card);border-radius:10px;padding:.5rem .8rem;font:inherit;font-size:.9rem;color:var(--c-primary);cursor:pointer}
+.nav-toggle:hover{background:var(--c-tint)}
+#nav-menu{display:flex;gap:.35rem;margin-left:auto;list-style:none;padding:0;margin-block:0;align-items:center}
+#nav-menu a{display:block;padding:.45rem .78rem;border-radius:999px;color:var(--c-ink-2);font-size:.93rem;font-weight:600;transition:background .2s,color .2s}
+#nav-menu a:hover,#nav-menu a[aria-current="true"]{background:var(--c-primary);color:#fff}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;border-radius:999px;padding:.62rem 1.25rem;transition:transform .18s,box-shadow .18s,background .2s;background:var(--c-accent);color:#fff}
+.btn:hover{background:#cf6127;transform:translateY(-2px);box-shadow:0 8px 18px rgba(226,116,58,.3);color:#fff}
+.btn-outline{background:transparent;color:var(--c-primary);border:1.5px solid var(--c-primary)}
+.btn-outline:hover{background:var(--c-primary);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(23,58,55,.94),rgba(29,78,74,.86) 55%,rgba(226,116,58,.78)),
+    url("https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.8rem)}
+.hero .tagline{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.28rem .9rem;font-size:.84rem;letter-spacing:.08em;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.85rem,1.2rem + 3vw,3.15rem);max-width:20em;color:#fff}
+.hero p.lead{font-size:clamp(1rem,.95rem + .3vw,1.14rem);max-width:46em;color:#e9f3f1}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.hero-actions .btn-outline{color:#fff;border-color:rgba(255,255,255,.7)}
+.hero-actions .btn-outline:hover{background:#fff;color:var(--c-primary)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1rem 1.1rem}
+.stat b{display:block;font-size:clamp(1.2rem,1rem + 1vw,1.7rem);color:#fff;line-height:1.2}
+.stat span{font-size:.82rem;color:#d7e7e4}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:56em;margin-bottom:1.8rem}
+.sec-head p{color:var(--c-ink-2);margin-bottom:0}
+.sec-alt{background:var(--c-card)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--c-accent);text-transform:uppercase;margin-bottom:.5rem}
+
+.grid{display:grid;gap:1.15rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+
+.card{background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.25rem 1.3rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(22,35,42,.13);border-color:var(--c-primary-soft)}
+.card h3{margin-bottom:.45rem}
+.card p:last-child{margin-bottom:0}
+.card .num{font-size:.78rem;font-weight:800;color:var(--c-accent);letter-spacing:.1em}
+
+/* topic list */
+.topic-toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.topic-toolbar input[type=search]{
+  flex:1 1 240px;min-width:0;border:1px solid var(--c-line);border-radius:999px;
+  padding:.62rem 1.1rem;font:inherit;background:var(--c-card);color:var(--c-ink);
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{border:1px solid var(--c-line);background:var(--c-card);color:var(--c-ink-2);border-radius:999px;padding:.4rem .95rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--c-primary);color:var(--c-primary)}
+.chip[aria-pressed="true"]{background:var(--c-primary);color:#fff;border-color:var(--c-primary)}
+.topic-card{display:flex;flex-direction:column;gap:.6rem}
+.topic-card .meta{font-size:.8rem;color:var(--c-ink-2);display:flex;gap:.7rem;flex-wrap:wrap}
+.topic-card .tag{background:var(--c-tint);color:var(--c-primary);border-radius:999px;padding:.12rem .6rem;font-size:.76rem;font-weight:700}
+.topic-actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:auto;padding-top:.5rem}
+.mini{border:1px solid var(--c-line);background:#fff;border-radius:999px;padding:.34rem .85rem;font:inherit;font-size:.82rem;font-weight:600;color:var(--c-ink-2);cursor:pointer;transition:.2s}
+.mini:hover{border-color:var(--c-accent);color:var(--c-accent)}
+.mini[aria-pressed="true"]{background:var(--c-accent);color:#fff;border-color:var(--c-accent)}
+.mini.fav[aria-pressed="true"]{background:var(--c-primary);border-color:var(--c-primary)}
+.empty-state{display:none;padding:2rem;text-align:center;color:var(--c-ink-2);border:1px dashed var(--c-line);border-radius:var(--radius);background:#fff}
+.empty-state.show{display:block}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.2rem;width:34px;height:34px;border-radius:50%;background:var(--c-primary);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem}
+.step h3{margin-top:.6rem;font-size:1.02rem}
+
+/* ranking table */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.rank-item{display:flex;align-items:center;gap:.9rem;background:var(--c-card);border:1px solid var(--c-line);border-radius:12px;padding:.85rem 1rem;transition:.2s}
+.rank-item:hover{border-color:var(--c-primary-soft);transform:translateX(4px)}
+.rank-item .rk{width:2rem;height:2rem;flex:0 0 auto;border-radius:8px;background:var(--c-tint);color:var(--c-primary);display:grid;place-items:center;font-weight:800}
+.rank-item:nth-child(1) .rk{background:var(--c-accent);color:#fff}
+.rank-item:nth-child(2) .rk{background:var(--c-accent-soft);color:#fff}
+.rank-item:nth-child(3) .rk{background:var(--c-primary-soft);color:#fff}
+.rank-item .t{flex:1;min-width:0}
+.rank-item .t b{display:block;font-size:.97rem}
+.float-btn{margin-left:auto;flex:0 0 auto;border:0;background:transparent;cursor:pointer;font:inherit;font-size:.84rem;font-weight:700;color:var(--c-accent);display:flex;align-items:center;gap:.35rem;padding:.3rem .5rem;border-radius:8px}
+.float-btn:hover{background:#fff3ea}
+.float-btn[aria-pressed="true"]{color:#fff;background:var(--c-accent)}
+
+/* news */
+.news-item{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--c-line)}
+.news-item:last-child{border-bottom:0}
+.news-date{flex:0 0 auto;text-align:center;background:var(--c-tint);color:var(--c-primary);border-radius:10px;padding:.4rem .7rem;font-weight:800;line-height:1.2;font-size:.82rem}
+.news-date span{display:block;font-size:1.05rem}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.news-item p{margin:0;color:var(--c-ink-2);font-size:.92rem}
+
+/* faq */
+.faq{border:1px solid var(--c-line);border-radius:var(--radius);background:var(--c-card);overflow:hidden}
+.faq details{border-bottom:1px solid var(--c-line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{cursor:pointer;padding:1rem 1.2rem;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--c-ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--c-accent);font-weight:800;font-size:1.1rem}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:var(--c-tint)}
+.faq .a{padding:0 1.2rem 1.15rem;color:var(--c-ink-2)}
+
+/* join / cta */
+.cta{background:linear-gradient(120deg,var(--c-primary),#2c6b64 60%,#3c8178);color:#eaf3f0;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);display:grid;gap:1.2rem;grid-template-columns:1.4fr 1fr;align-items:center}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#d5e6e3;margin-bottom:0}
+.form-field{display:flex;flex-direction:column;gap:.45rem}
+.form-field label{font-size:.85rem;font-weight:700;color:#fff}
+.form-field input{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);border-radius:10px;padding:.65rem .9rem;font:inherit;color:#fff}
+.form-field input::placeholder{color:#c6dbd7}
+
+/* author dialog + toast */
+dialog{border:0;border-radius:16px;padding:0;max-width:min(92vw,480px);box-shadow:0 24px 60px rgba(10,20,25,.32)}
+dialog::backdrop{background:rgba(15,28,32,.55)}
+.dlg-head{background:var(--c-primary);color:#fff;padding:1rem 1.3rem;display:flex;justify-content:space-between;align-items:center}
+.dlg-head h3{color:#fff;margin:0;font-size:1.05rem}
+.dlg-close{border:0;background:transparent;color:#fff;font-size:1.3rem;cursor:pointer;line-height:1;padding:.2rem .4rem;border-radius:8px}
+.dlg-close:hover{background:rgba(255,255,255,.18)}
+.dlg-body{padding:1.2rem 1.3rem;color:var(--c-ink-2)}
+.dlg-body strong{color:var(--c-ink)}
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);background:var(--c-ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;box-shadow:var(--shadow);transition:transform .3s;z-index:100}
+#toast.show{transform:translate(-50%,0)}
+
+#toTop{position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--c-primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--c-accent)}
+
+/* footer */
+.site-footer{background:#132a2f;color:#c4d6d3;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.4rem;font-size:.9rem}
+.site-footer a{color:#c4d6d3}
+.site-footer a:hover{color:var(--c-accent-soft)}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#93aaa7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  #nav-menu{
+    position:absolute;top:100%;left:0;right:0;background:var(--c-card);
+    border-bottom:1px solid var(--c-line);flex-direction:column;align-items:stretch;
+    gap:0;padding:.5rem 1rem 1rem;display:none;box-shadow:var(--shadow);margin-left:0;
+  }
+  #nav-menu.open{display:flex}
+  #nav-menu a{border-radius:10px;padding:.7rem .8rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .hero-inner{padding-top:2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>每日爆料大赛</strong> · 第 <span id="roundNo">128</span> 期赛程进行中，今日 23:59 前投稿计入本期榜单</span>
+    <span>当前时间：2026/12/03</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="每日爆料大赛 首页">
+      <span class="mark" aria-hidden="true">爆</span>每日爆料大赛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav-menu">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul id="nav-menu">
+        <li><a href="#about">赛事介绍</a></li>
+        <li><a href="#topics">今日爆料话题</a></li>
+        <li><a href="#rules">参赛规则</a></li>
+        <li><a href="#ranking">赛程榜单</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="btn" href="#join">立即投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <span class="tagline">原创爆料 · 有奖活动 · 每日更新</span>
+      <h1 id="hero-title">每日爆料大赛，让普通人的每一次原创爆料被认真看见</h1>
+      <p class="lead">每日爆料大赛是一档持续更新的原创爆料投稿活动。每天由组委会发布若干生活、消费、文化、科技方向的爆料话题，参赛者用自己的真实见闻与独立观察提交爆料作品，经编辑复核与用户投票共同产生当日榜单。活动不设门槛，也不需要专业设备，一部手机加一份好奇心，就能加入这场面向所有人的创意征集。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#topics">查看今日爆料话题</a>
+        <a class="btn btn-outline" href="#rules">了解参赛规则</a>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>128</b><span>已举办期数</span></div>
+        <div class="stat" role="listitem"><b>4.7万</b><span>累计投稿篇数</span></div>
+        <div class="stat" role="listitem"><b>8200+</b><span>活跃参赛者</span></div>
+        <div class="stat" role="listitem"><b>12</b><span>荣誉徽章等级</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">每日爆料大赛是什么样的活动</h2>
+        <p>我们把「爆料」理解为一种负责任的表达：说清楚看到了什么、凭什么这么说、对别人有什么参考价值。每日爆料大赛用固定赛程、公开评分和长期积分，把这种表达变成可以持续参与的游戏化创作。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01 赛程</span>
+          <h3>每日一期，节奏清晰</h3>
+          <p>每天上午 9:00 发布当日爆料话题，23:59 截止收稿，次日 12:00 公布当日榜单。连续参赛会保留积分与连胜纪录，中途休息也不会清零。这种短周期赛程让上班族、学生和自由职业者都能找到适合自己的参与时间。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 评审</span>
+          <h3>编辑复核 + 用户投票</h3>
+          <p>每篇爆料投稿会经过编辑的合规与真实性复核，然后进入公开投票池。最终得分由复核评级（40%）、用户点赞（40%）和话题相关度（20%）合成。用户投票结果实时显示，让整个爆料大赛的过程保持透明可查。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 奖励</span>
+          <h3>积分、徽章与荣誉榜</h3>
+          <p>参赛积分可以兑换活动周边与线下观赛席位，连续上榜的创作者会被授予「金话筒爆料官」「月度锐眼」等荣誉徽章。徽章永久展示在个人主页，也是受邀参与年度爆料大赛总决赛的凭证。奖励不是目的，被看见才是。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics with filtering -->
+  <section id="topics" class="sec-alt" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Today's Topics</span>
+        <h2 id="topics-title">今日爆料话题：搜索与标签筛选</h2>
+        <p>从下面的今日话题里挑一个你最熟悉的方向开始你的爆料投稿。可以按标签筛选，也可以直接搜索关键词，例如「消费」「校园」「城市」。</p>
+      </div>
+
+      <div class="topic-toolbar">
+        <label class="sr-only" for="topicSearch">搜索今日爆料话题</label>
+        <input id="topicSearch" type="search" placeholder="搜索话题或关键词，例如：消费 / 校园 / 城市">
+        <div class="chips" role="group" aria-label="话题标签筛选">
+          <button class="chip" data-tag="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-tag="消费" aria-pressed="false" type="button">消费</button>
+          <button class="chip" data-tag="城市" aria-pressed="false" type="button">城市</button>
+          <button class="chip" data-tag="校园" aria-pressed="false" type="button">校园</button>
+          <button class="chip" data-tag="科技" aria-pressed="false" type="button">科技</button>
+          <button class="chip" data-tag="生活" aria-pressed="false" type="button">生活</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="topicList">
+        <article class="card topic-card" data-tag="消费" data-keywords="消费 价格 日常 账本 购物">
+          <span class="tag">消费</span>
+          <h3>「一行真实价格」爆料挑战</h3>
+          <p class="meta"><span>截止 今日 23:59</span><span>剩余席位 40</span></p>
+          <p>记录你在过去 7 天内遇到的一次价格变化，用一段文字加一张现场照片讲清楚它带来的真实感受。这是每日爆料大赛最受欢迎的话题之一，重点在于细节与可验证性，而不是情绪表达。</p>
+          <div class="topic-actions">
+            <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">214</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="城市" data-keywords="城市 街区 通勤 公共空间 夜间">
+          <span class="tag">城市</span>
+          <h3>我家楼下的公共空间观察</h3>
+          <p class="meta"><span>截止 今日 23:59</span><span>剩余席位 26</span></p>
+          <p>从一条街、一个公交站、一片小广场出发，写下你长期观察到的变化。优秀的爆料投稿往往能用具体场景替代抽象判断，这也是组委会给高分作品的共同评语。</p>
+          <div class="topic-actions">
+            <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">168</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="校园" data-keywords="校园 学生 课堂 宿舍 社团">
+          <span class="tag">校园</span>
+          <h3>校园里最容易忽略的一句话</h3>
+          <p class="meta"><span>截止 今日 23:59</span><span>剩余席位 55</span></p>
+          <p>宿舍、食堂、教室、社团活动室，这些场景里常常藏着最有共鸣的原创爆料。请隐去可识别身份的信息，只保留能让人会心一笑又有所思考的部分。</p>
+          <div class="topic-actions">
+            <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">132</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="科技" data-keywords="科技 手机 应用 效率 数码">
+          <span class="tag">科技</span>
+          <h3>一个 App 的 30 天使用手记</h3>
+          <p class="meta"><span>截止 今日 23:59</span><span>剩余席位 33</span></p>
+          <p>选一个你已经使用超过一个月的工具类应用，写下它真正改变了你哪一件小事。科技方向的爆料大赛作品鼓励实测与截图，避免单纯的参数堆砌与功能罗列。</p>
+          <div class="topic-actions">
+            <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">197</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="生活" data-keywords="生活 家常 菜市场 手艺 邻里">
+          <span class="tag">生活</span>
+          <h3>菜市场里的手艺人与手写价签</h3>
+          <p class="meta"><span>截止 今日 23:59</span><span>剩余席位 48</span></p>
+          <p>菜市场是生活类爆料投稿最好的取材地。拍一张手写价签、记一句吆喝、写一段和摊主的对话，都能构成每日爆料大赛里最扎实的素材。请先征得对方同意再拍摄。</p>
+          <div class="topic-actions">
+            <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">151</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card topic-card" data-tag="城市" data-keywords="城市 夜间 灯光 夜市 行业">
+          <span class="tag">城市</span>
+          <h3>夜间经济的三个反常识细节</h3>
+          <p class="meta"><span>截止 今日 23:59</span><span>剩余席位 21</span></p>
+          <p>夜市、便利店、末班公交与深夜食堂，构成城市最柔软的时段。写三件与常识相反的观察，是本期每日爆料大赛中加分项的写法，越具体越容易被投票池选中。</p>
+          <div class="topic-actions">
+            <button class="mini like" type="button" aria-pressed="false">👍 点赞 <span class="n">176</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-state" id="topicEmpty">没有找到匹配的爆料话题，试试更换关键词或切换到「全部」标签。</p>
+    </div>
+  </section>
+
+  <!-- Rules / Steps -->
+  <section id="rules" aria-labelledby="rules-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">How to join</span>
+        <h2 id="rules-title">参加每日爆料大赛的四步流程</h2>
+        <p>整个流程不超过十分钟。首次参加的创作者只需要注册、选话题、提交爆料、等待复核，就能在次日看到自己的作品是否进入榜单。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>选一个今日话题</h3>
+          <p>从当日发布的爆料话题中挑选最贴近你生活经验的一个。话题在每天 9:00 更新，覆盖消费、城市、校园、科技与生活五个方向，每期至少开放六个选题。</p>
+        </div>
+        <div class="step">
+          <h3>写出你的原创爆料</h3>
+          <p>建议 300 到 800 字，配 1 到 3 张自摄图片。讲清楚时间、地点、发生了什么、你观察到什么，避免引用未核实的二手信息。原创性是每日爆料大赛评审的核心得分项。</p>
+        </div>
+        <div class="step">
+          <h3>等待编辑复核</h3>
+          <p>复核通常在 2 小时内完成，重点关注内容真实性与隐私合规。涉及未成年人与个人信息的爆料投稿会被要求补充打码或删改，复核意见会完整反馈给参赛者。</p>
+        </div>
+        <div class="step">
+          <h3>进入投票池并结算</h3>
+          <p>通过复核的作品进入当日投票池，用户投票与编辑评级共同决定名次。次日中午 12:00 结算积分，同时开放下一期话题，连续上榜还有额外连胜奖励。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranking with likes -->
+  <section id="ranking" class="sec-alt" aria-labelledby="ranking-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Leaderboard</span>
+        <h2 id="ranking-title">本期爆料大赛榜单（实时投票）</h2>
+        <p>下面是第 128 期每日爆料大赛的实时榜单样例。点击右侧按钮可以为你认同的爆料作品点赞，数字会即时变化并同步到页面统计。</p>
+      </div>
+      <ol class="rank-list" id="rankList">
+        <li class="rank-item">
+          <span class="rk">1</span>
+          <span class="t"><b>《一条街的早市，五年里少了一半摊位》</b><span>城市观察 · 作者「北岸阿姨」 · 复核等级 A</span></span>
+          <button class="float-btn like" type="button" aria-pressed="false" aria-label="为这篇爆料作品点赞">♥ <span class="n">1236</span></button>
+        </li>
+        <li class="rank-item">
+          <span class="rk">2</span>
+          <span class="t"><b>《我把一周的早餐支出记成了流水账》</b><span>消费记录 · 作者「周三面包」 · 复核等级 A</span></span>
+          <button class="float-btn like" type="button" aria-pressed="false" aria-label="为这篇爆料作品点赞">♥ <span class="n">988</span></button>
+        </li>
+        <li class="rank-item">
+          <span class="rk">3</span>
+          <span class="t"><b>《宿舍楼下那台永远多找五毛的洗衣机》</b><span>校园日常 · 作者「晚自习下线」 · 复核等级 B</span></span>
+          <button class="float-btn like" type="button" aria-pressed="false" aria-label="为这篇爆料作品点赞">♥ <span class="n">741</span></button>
+        </li>
+        <li class="rank-item">
+          <span class="rk">4</span>
+          <span class="t"><b>《用了 30 天，我删掉了三个效率应用》</b><span>科技手记 · 作者「终端小黑」 · 复核等级 A</span></span>
+          <button class="float-btn like" type="button" aria-pressed="false" aria-label="为这篇爆料作品点赞">♥ <span class="n">620</span></button>
+        </li>
+        <li class="rank-item">
+          <span class="rk">5</span>
+          <span class="t"><b>《夜市摊主的一句话，让我理解了淡季》</b><span>夜经济 · 作者「十点不睡」 · 复核等级 B</span></span>
+          <button class="float-btn like" type="button" aria-pressed="false" aria-label="为这篇爆料作品点赞">♥ <span class="n">507</span></button>
+        </li>
+      </ol>
+      <p style="margin-top:1.2rem;color:var(--c-ink-2);font-size:.92rem">榜单规则说明：用户点赞用于人气参考，不单独决定名次。若发现刷票或内容与复核不符，组委会保留调整名次的权利，并在赛事资讯栏目公示。</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News</span>
+        <h2 id="news-title">每日爆料大赛最新资讯与赛程公告</h2>
+        <p>赛程调整、话题预告、违规处理与荣誉榜公示都会在这里第一时间更新，建议参赛者每次投稿前扫一眼最新公告。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <article class="news-item">
+            <div class="news-date"><span>03</span>12月</div>
+            <div>
+              <h3>第 128 期赛程开启，新增「夜经济」观察方向</h3>
+              <p>组委会在原有五个方向基础上补充夜经济选题，鼓励参赛者关注夜市、便利店与深夜公共交通的真实变化。本期每日爆料大赛的复核团队也相应扩充至 14 人，复核时效承诺维持在 2 小时以内。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><span>02</span>12月</div>
+            <div>
+              <h3>年度荣誉徽章评审启动，12 位创作者入围</h3>
+              <p>「年度锐眼爆料官」评审工作已经展开，评选依据为全年上榜次数、复核等级与用户投票稳定性。入围者的爆料投稿将集结为年度合辑，并在官方账号做专题展示。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><span>01</span>12月</div>
+            <div>
+              <h3>隐私合规提示更新：人脸与门牌号需打码</h3>
+              <p>近期复核中发现部分作品包含可识别个人信息，组委会更新了投稿合规提示。含人脸、车牌、门牌号与联系方式的图片需提前处理，否则将进入待修改状态，不影响后续投稿。</p>
+            </div>
+          </article>
+        </div>
+        <div>
+          <article class="news-item">
+            <div class="news-date"><span>29</span>11月</div>
+            <div>
+              <h3>话题预告：冬季消费投诉与预付费退款观察</h3>
+              <p>第 129 期将开放预付费退款的体验类选题，欢迎参赛者用时间线与金额明细的方式呈现过程。组委会提醒，涉及具体商家的爆料投稿请以事实陈述为主，避免未经核实的定性描述。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><span>27</span>11月</div>
+            <div>
+              <h3>月度榜单公示：11 月上榜 186 篇原创爆料</h3>
+              <p>整个 11 月共有 186 篇作品进入每日榜单，其中校园与城市两个方向占比最高。月度冠军来自消费方向的图文长帖，作者表示参赛前完全没有写作经验，这条经验也鼓励了更多新面孔加入。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><span>25</span>11月</div>
+            <div>
+              <h3>点赞机制升级：支持取消点赞与防重复计票</h3>
+              <p>投票池新增同一设备短时间内的重复点赞识别，用户端也可以取消点赞。组委会希望通过机制设计让每日爆料大赛的榜单更接近真实关注度，而不是操作结果。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join CTA -->
+  <section id="join" class="sec-alt" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow">Join now</span>
+          <h2 id="join-title">提交你的第一篇爆料投稿</h2>
+          <p>不需要剪辑，不需要专业设备。把今天你看到的那个细节写下来，就是每日爆料大赛想要的内容。填写下方信息后，组委会会通过站内消息发送当日话题链接与投稿模板。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <div class="form-field">
+            <label for="joinName">创作者昵称</label>
+            <input id="joinName" name="nickname" type="text" placeholder="例如：周三面包" autocomplete="nickname" required>
+          </div>
+          <div class="form-field" style="margin-top:.8rem">
+            <label for="joinContact">接收投稿模板的联系方式</label>
+            <input id="joinContact" name="contact" type="text" placeholder="邮箱或手机号" required>
+          </div>
+          <button class="btn" type="submit" style="margin-top:1rem;width:100%">提交报名并领取投稿模板</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于每日爆料大赛的常见问题</h2>
+        <p>下面整理了参赛者与官方客服沟通中出现频次最高的十个问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>完全的新手可以参加每日爆料大赛吗？</summary>
+          <div class="a">可以。活动没有资历限制，注册账号后即可选择当日话题投稿。组委会给出的是找素材、写结构、配图片三步模板，照做就能完成一篇合格的原创爆料，多数新人首周就能上榜。</div>
+        </details>
+        <details>
+          <summary>一篇合格的爆料投稿需要写多长？</summary>
+          <div class="a">建议 300 到 800 字，重点是信息完整而不是字数多。需要交代清楚时间、地点、观察对象和你的判断依据。图片建议 1 到 3 张，优先使用自己拍摄的现场照片，避免使用来源不明的网图。</div>
+        </details>
+        <details>
+          <summary>投稿会泄露我的真实身份吗？</summary>
+          <div class="a">公开页面只展示你设置的创作者昵称，不展示注册信息。涉及人脸的图片在复核阶段会被要求打码。如果你不希望作品出现在榜单页面，可以在投稿时主动勾选匿名发布选项。</div>
+        </details>
+        <details>
+          <summary>每天可以提交几篇爆料作品？</summary>
+          <div class="a">每位参赛者每天最多提交 3 篇作品，其中只有 1 篇计入当日正式榜单，其余作为补充投稿展示在个人主页。这样做是为了保证投票池的公平性，也让内容质量比数量更重要。</div>
+        </details>
+        <details>
+          <summary>如果当天没有时间，会中断连胜吗？</summary>
+          <div class="a">连胜中断不影响历史积分与徽章。连续上榜纪录以自然日为周期，中断后重新计数即可，已经获得的荣誉徽章永久保留，也不会影响后续参加每日爆料大赛的任何权益。</div>
+        </details>
+        <details>
+          <summary>点赞数会直接决定榜单名次吗？</summary>
+          <div class="a">不会。榜单得分中用户点赞占 40%，编辑复核评级占 40%，话题相关度占 20%。系统会识别异常刷票行为，发现后只保留正常投票部分，并在赛事资讯栏目公示处理结果。</div>
+        </details>
+        <details>
+          <summary>商家的内容可以投稿爆料吗？</summary>
+          <div class="a">涉及具体商家的内容，请以个人真实消费体验和可验证的凭证为基础，陈述事实与过程，避免使用未经核实的定性描述或带有攻击性的表述。组委会不支持任何形式的商业攻击。</div>
+        </details>
+        <details>
+          <summary>积分和徽章有哪些实际用途？</summary>
+          <div class="a">积分可在官方周边兑换区使用，也可用于报名线下观赛与分享会。荣誉徽章展示在个人主页并作为年度评选依据，连续获得高等级的创作者会被邀请参与年度爆料大赛特别企划。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>每日爆料大赛</h4>
+        <p style="font-size:.9rem;color:#a9c0bd">每日爆料大赛是面向普通创作者的原创爆料投稿活动，通过固定赛程、公开复核与用户投票，让生活里的细节被认真记录、被更多人看见。</p>
+      </div>
+      <div>
+        <h4>赛程入口</h4>
+        <ul>
+          <li><a href="#topics">今日爆料话题</a></li>
+          <li><a href="#ranking">本期实时榜单</a></li>
+          <li><a href="#news">赛程公告</a></li>
+          <li><a href="#rules">参赛规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">报名入口</a></li>
+          <li><a href="javascript:void(0)" id="copyLink">复制本页链接</a></li>
+          <li><a href="javascript:void(0)" id="openReport">违规内容举报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>组委会说明</h4>
+        <ul>
+          <li>复核时效：每日 9:00–22:00</li>
+          <li>榜单结算：次日 12:00</li>
+          <li>投稿邮箱：editor@baoliaodasai.example</li>
+          <li>第 128 期收稿截止：今日 23:59</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 每日爆料大赛组委会 · 原创爆料有奖活动 · 粉丝投稿大赛</span>
+      <span>页面更新日期：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="reportDialog" aria-labelledby="reportTitle">
+  <div class="dlg-head">
+    <h3 id="reportTitle">违规内容举报</h3>
+    <button class="dlg-close" type="button" data-close>×</button>
+  </div>
+  <div class="dlg-body">
+    <p><strong>感谢你帮助维护爆料大赛的内容质量。</strong></p>
+    <p>请简述你发现的问题，例如抄袭、隐私泄露、恶意刷票或不实信息。组委会会在复核后 24 小时内反馈处理结果，举报人信息不会公开。</p>
+    <label class="sr-only" for="reportText">举报内容描述</label>
+    <textarea id="reportText" rows="4" style="width:100%;border:1px solid var(--c-line);border-radius:10px;padding:.7rem;font:inherit" placeholder="例如：某篇作品使用了他人拍摄的照片"></textarea>
+    <button class="btn" type="button" id="reportSubmit" style="margin-top:.9rem">提交举报</button>
+  </div>
+</dialog>
+
+<script>
+(function(){
+  /* 1. 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('nav-menu');
+  toggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '× 关闭' : '☰ 菜单';
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 2. 话题搜索 + 标签筛选 */
+  var search = document.getElementById('topicSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicList .topic-card'));
+  var empty = document.getElementById('topicEmpty');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var text = (card.textContent + ' ' + (card.dataset.keywords||'')).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 3. 点赞数字变化 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(!likeBtn) return;
+    var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+    var numEl = likeBtn.querySelector('.n');
+    var n = parseInt(numEl.textContent, 10) || 0;
+    if(pressed){
+      likeBtn.setAttribute('aria-pressed','false');
+      numEl.textContent = n - 1;
+      showToast('已取消点赞');
+    }else{
+      likeBtn.setAttribute('aria-pressed','true');
+      numEl.textContent = n + 1;
+      showToast('点赞成功，已计入本期爆料大赛人气');
+    }
+  });
+
+  /* 4. 收藏状态切换 */
+  document.addEventListener('click', function(e){
+    var favBtn = e.target.closest('.fav');
+    if(!favBtn) return;
+    var pressed = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    favBtn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+    showToast(pressed ? '已从收藏夹移除' : '已收藏该爆料话题');
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 5. 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制，快去分享爆料大赛吧'); });
+    }else{
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(t);
+      showToast('页面链接已复制');
+    }
+  });
+
+  /* 6. 举报弹窗 */
+  var reportDialog = document.getElementById('reportDialog');
+  document.getElementById('openReport').addEventListener('click', function(e){
+    e.preventDefault();
+    if(reportDialog.showModal) reportDialog.showModal();
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    reportDialog.close();
+    showToast('举报已提交，组委会将在 24 小时内反馈');
+  });
+  reportDialog.addEventListener('click', function(e){
+    if(e.target === reportDialog || e.target.closest('[data-close]')) reportDialog.close();
+  });
+
+  /* 7. 报名表单校验 */
+  var form = document.getElementById('joinForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var contact = document.getElementById('joinContact').value.trim();
+    if(!name || !contact){
+      showToast('请填写昵称和联系方式后再提交');
+      return;
+    }
+    showToast('报名成功，投稿模板已发送至你的联系方式');
+    form.reset();
+  });
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 9. 导航当前高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#nav-menu a[href^="#"]'));
+  var targets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && targets.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    targets.forEach(function(t){ io.observe(t); });
+  }
+})();
+</script>
+</body>
+</html>
